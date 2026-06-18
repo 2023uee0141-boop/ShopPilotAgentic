@@ -1,6 +1,7 @@
 from typing import TypedDict, List, Dict, Any
+from langgraph.graph import MessagesState
 
-class ShoppilotState(TypedDict):
+class ShoppilotState(MessagesState):
     query: str
     requirements: Dict[str, Any]
     search_results: List[Dict[str, Any]]
